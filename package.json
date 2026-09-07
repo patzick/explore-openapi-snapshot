@@ -31,12 +31,12 @@
     "@types/node": "26.0.0",
     "@typescript/native-preview": "7.0.0-dev.20260707.2",
     "@vercel/ncc": "0.44.0",
-    "oxfmt": "0.60.0",
+    "oxfmt": "0.66.0",
     "oxlint": "1.71.0",
     "oxlint-tsgolint": "0.24.0",
     "typescript": "6.0.3",
     "vitest": "4.1.9",
-    "zod": "4.4.3"
+    "zod": "4.5.4"
   },
   "engines": {
     "node": ">=20"
