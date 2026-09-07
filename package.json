@@ -28,11 +28,11 @@
     "@actions/github": "9.1.1"
   },
   "devDependencies": {
-    "@types/node": "26.0.0",
+    "@types/node": "26.4.1",
     "@typescript/native-preview": "7.0.0-dev.20260707.2",
-    "@vercel/ncc": "0.44.0",
+    "@vercel/ncc": "0.45.0",
     "oxfmt": "0.60.0",
-    "oxlint": "1.71.0",
+    "oxlint": "1.81.0",
     "oxlint-tsgolint": "0.24.0",
     "typescript": "6.0.3",
     "vitest": "4.1.9",
